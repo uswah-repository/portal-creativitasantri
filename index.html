@@ -1,29 +1,69 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Portal Creativitasantri</title> 
+
+  <meta name="viewport"
+    content="width=device-width,
+    initial-scale=1.0,
+    maximum-scale=1.0,
+    viewport-fit=cover">
+
+  <title>Creativitasantri.id</title>
 
   <style>
-    body {
+    * {
       margin: 0;
       padding: 0;
-      overflow: hidden; /* Biar ga ada scrollbar */
-      background-color: #0d1117; /* Warna background gelap biar pas loading ga silau */
+      box-sizing: border-box;
     }
-    iframe {
-      border: none;
-      width: 100vw;
-      height: 100vh;
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0d1117;
+    }
+
+    body {
+      position: fixed;
+      inset: 0;
+    }
+
+    .app-container {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: #0d1117;
+    }
+
+    .app-iframe {
       display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+      overflow: hidden;
+      background: #0d1117;
     }
   </style>
 </head>
+
 <body>
 
-  <iframe src="https://script.google.com/macros/s/AKfycbwBhZEJvsg_W1bRRZY1Cp3ESR-tzB8FWlgfRJI0AqvqMpTS3kQFnp2k315wuGJM66FG/exec"></iframe>
+  <main class="app-container">
+
+    <iframe
+      class="app-iframe"
+      src="https://script.google.com/macros/s/AKfycbwBhZEJvsg_W1bRRZY1Cp3ESR-tzB8FWlgfRJI0AqvqMpTS3kQFnp2k315wuGJM66FG/exec"
+      allow="fullscreen"
+      loading="eager">
+    </iframe>
+
+  </main>
 
 </body>
 </html>
